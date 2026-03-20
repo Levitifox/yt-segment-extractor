@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "yt-dlp Segment Extractor",
+    "version": "1.4.0",
+    "description": "Generates a yt-dlp command to download a specific segment of a YouTube video.",
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "permissions": [
+        "activeTab"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
